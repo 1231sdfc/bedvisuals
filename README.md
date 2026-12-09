@@ -10,7 +10,7 @@
 [![Modules](https://img.shields.io/badge/Modules-44%20Legit-2EE68B?style=for-the-badge)](#module-catalog-44-legit-modules)
 [![Build](https://img.shields.io/github/actions/workflow/status/1231sdfc/bedvisuals/build.yml?style=for-the-badge&label=CI%20Build)](https://github.com/1231sdfc/bedvisuals/actions)
 [![Downloads](https://img.shields.io/github/downloads/1231sdfc/bedvisuals/total?style=for-the-badge&color=45D0FF)](https://github.com/1231sdfc/bedvisuals/releases)
-[![License](https://img.shields.io/badge/License-MIT-A65EFF?style=for-the-badge)](LICENSE)
+[![License](https://img.shields.io/badge/License-GPL--3.0-A65EFF?style=for-the-badge)](LICENSE)
 
 <h3>
   <a href="https://github.com/1231sdfc/bedvisuals/releases/latest">Download Latest Release (v1.0.0)</a>
@@ -194,8 +194,8 @@ build/libs/bedvisuals-1.8.9-1.0.0.jar
 **Is BedVisuals allowed on Hypixel / BlocksMC / PikaNetwork / Jartex?**  
 BedVisuals is built as a **strictly legit visual & HUD PvP client** (Lunar / Feather / Badlion category). It does **not** include combat automation, macros, projectile trajectories, minimaps/radars, or through-wall ESP. As with any third-party Minecraft modification, use at your own discretion according to each server's rules.
 
-**Is this safe / open source?**  
-Yes — 100% of the source code is public under the MIT license, with zero obfuscation and automated GitHub Actions builds.
+**Is this safe / open source? Can I fork BedVisuals?**  
+Yes! BedVisuals is licensed under the **[GNU General Public License v3.0 (GPL-3.0)](LICENSE)**. You are free to fork, modify, and redistribute it — **on the strict condition that any distributed fork or build must also remain open source under GPL-3.0** with its full corresponding source code publicly available (closed-source or obfuscated redistributions are not permitted).
 
 ---
 
@@ -209,7 +209,7 @@ Yes — 100% of the source code is public under the MIT license, with zero obfus
 - **44 строго легитных модуля** — `1.7 Animations`, `BedWars Resources` (живой счётчик твоего железа/золота/алмазов/изумрудов/шерсти/фаерболов в инвентаре), `BedWars Session`, `Keystrokes + CPS`, `Target HUD`, `Toggle Sprint`, `Combo & Reach`, стеклянный перетаскиваемый `Scoreboard`, `Hit Color`, `Hurt Cam`, `Low Fire`, `Block Overlay`, `Item Physic`, процедурные HD-плащи (`Cape`), `Kill Effects`, `Zoom` (`C`), `Static FOV`, `Chat Tweaks + AutoGG` и `Optimizer`.
 - **Кастомное главное меню** с быстрым входом в 1 клик на Hypixel, BlocksMC, PikaNetwork и Jartex (отключается в модуле `Click GUI`).
 - **Обмен конфигами** — копируй и делись всей настройкой одной строкой `BV1:...` во вкладке `Конфиги`.
-- **Полностью открытый исходный код** — никакой обфускации, прозрачная сборка в GitHub Actions.
+- **Лицензия GNU GPL v3.0** — полностью открытый исходный код: любой может форкать и выкладывать свои версии клиента **только при условии открытого исходного кода** под той же лицензией GPL-3.0 (закрытые и обфусцированные сборки запрещены).
 
 ### Установка
 1. Установи **Minecraft Forge 1.8.9** (`11.15.1.2318`).
