@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "minVersion": "0.7.11",
+  "package": "dev.bedvisuals.mixin",
+  "refmap": "mixins.bedvisuals.refmap.json",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [],
+  "client": [
+    "MinecraftMixin",
+    "EntityRendererMixin",
+    "ItemRendererMixin",
+    "RendererLivingEntityMixin",
+    "RenderManagerMixin",
+    "RenderEntityItemMixin",
+    "GuiIngameMixin",
+    "GuiNewChatMixin",
+    "AbstractClientPlayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "bedvisuals",
+    "name": "BedVisuals",
+    "description": "Sleek 100% legit BedWars & Minigames PvP visual client for Minecraft 1.8.9, forked from FrostVisuals.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["FrostVisuals / BedVisuals"],
+    "credits": "Forked from FrostVisuals 4.0.2 and engineered for 1.8.9 BedWars PvP",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
